@@ -1,0 +1,8 @@
+# 保证 index.html 逐字节入库：任何平台 clone / checkout 都不做换行或编码转换
+index.html -text
+
+# 其余文本文件统一 LF
+*.md   text eol=lf
+*.txt  text eol=lf
+*.py   text eol=lf
+*.sh   text eol=lf
