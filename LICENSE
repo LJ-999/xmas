@@ -1,30 +1,38 @@
-MIT License
+星光圣诞 · 2.0 高定自定义版
+版权所有 (c) 2026 芝士百宝盒
+作者抖音号：66252400862
+原版出处：https://aizhishifenxiang.cn/starlight-tree.html
 
-Copyright (c) 2026 芝士百宝盒 (Cheese Treasure Box)
-Original work: https://aizhishifenxiang.cn/starlight-tree.html
+本作品「源码可见」，但不是开源软件。作者仅授予下列有限的使用权，
+其余一切权利均由作者保留。使用本作品即视为接受以下条款。
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+────────────────────────────────────
+一、允许（免费，无需申请）
+────────────────────────────────────
+1. 打开、运行、体验本作品；
+2. 将本作品**原样**部署到自己的服务器、GitHub Pages、对象存储等
+   静态托管空间，供他人访问使用；
+3. 将本文件**原样**转发、分享给他人（不得修改内容）；
+4. 个人学习、研究、欣赏。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+以上行为均须保留本许可文件与作者署名「芝士百宝盒」，
+不得删除页面内固定的「作者：芝士百宝盒」。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+────────────────────────────────────
+二、禁止（须取得作者书面授权）
+────────────────────────────────────
+1. **商业使用**：出售、出租、付费下载、置于付费墙之后、插入广告或
+   导流变现、作为商业产品或付费服务的一部分、用于商业推广物料；
+2. **修改后发布**：修改代码、配色、文案、标题，或拆分、重组、二次
+   开发后以任何形式发布（含发布修改版、衍生版）；
+3. **去除或替换署名**：删除、遮挡、替换「作者：芝士百宝盒」，
+   或改为他人名义；
+4. **冒充作者**：以自己名义宣称是本作品的创作者。
 
----
+────────────────────────────────────
+三、其它
+────────────────────────────────────
+本作品按「现状」提供，不附带任何明示或默示的担保，作者不对使用
+本作品产生的任何后果承担责任。
 
-附加署名要求（Additional attribution requirement）
-
-使用、复制、修改、分发本作品时，必须保留作者署名「芝士百宝盒」及原版出处链接
-https://aizhishifenxiang.cn/starlight-tree.html 。页面内固定的「作者：芝士百宝盒」
-不得删除或替换。此条为作者对 MIT 许可的附加要求，与上述条款具有同等效力。
+如需商业授权、定制开发或其它合作，请联系作者（抖音号 66252400862）。
